@@ -1,0 +1,122 @@
+body{display: flex; 
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+   min-height: 100vh;
+   font-family: Arial, Helvetica, sans-serif;
+background:radial-gradient(circle,white 1%, rgb(94, 182, 211) 40% ,grey 100%);
+}
+.main-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: min(90%, 750px);
+    padding: 30px;
+}
+.main-h1{
+    font-size: 2rem;
+    color: #2a306a;
+}
+.search-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: min(100%, 480px);
+    padding: 20px;
+}
+#searchBtn{ 
+    padding: 12px 22px;
+    font-size: 1rem;
+    background-color: #2a306a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#searchBtn:hover{
+    background-color: #7a87e8;
+}
+#searchBtn:active{
+    background-color: #a8a9b6;
+}
+#cityInput{
+        flex: 1;
+    min-width: 0;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+@media (max-width: 480px) {
+    .search-container {
+        flex-direction: column;
+    }
+}
+#locationTeller{
+      text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2a306a;
+    background: rgba(255, 255, 255, 0.45);
+    padding: 8px 16px;
+    border-radius: 10px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 12px auto;
+}
+#locationTeller:empty{
+    display: none;
+}
+#weatherResult{
+     width: 100%;
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #555;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px
+    
+}
+#weatherResult {
+    width: 100%;
+}
+
+.weather-section {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 24px;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.weather-section h2 {
+    margin-top: 0;
+    color: #2a306a;
+}
+@media (max-width: 600px) {
+    .weather-section {
+        padding: 16px;
+    }
+
+    .main-container {
+        padding: 16px;
+    }
+}
+#currentResult,
+#hourlyResult {
+    background: transparent;
+    padding: 0;
+    color: #334155;
+    font-size: 1rem;
+    line-height: 1.7;
+    white-space: pre-line;
+}
+@media (max-width: 600px) {
+    #weatherResult {
+        grid-template-columns: 1fr;
+    }
+}
