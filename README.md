@@ -29,3 +29,7 @@ This is a simple weather app, it retrieves weather information using the Open-Me
 2. Open the project folder in Visual Studio Code.
 3. Open `index.html`.
 4. Right-click inside the file and select **Open with Live Server**.
+
+## Live Demo
+
+[view Weather App](https://sigubell.github.io/weather-app-project/)
